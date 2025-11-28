@@ -36,3 +36,8 @@ a{
     padding: 10px;
     border-radius: 10px 10px 10px;
 }
+.poema#p2{
+    background-image: url(imagens/background002.jpg);
+    color: rgb(31, 3, 3);
+    background-position: center left;
+}
